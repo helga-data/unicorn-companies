@@ -10,13 +10,11 @@ Rather than looking at headline valuations alone, this analysis evaluates **net 
 
 ### 1. Overview & Industry Breakdown
 
-![Overview and Industry Breakdown](images/page1_overview_industry.png)
+page1_overview_industry.png
 
 ### 2. Geographic Distribution & Top Investors
 
-![Geographic Distribution and Top Investors](images/page2_geography_investors.png)
-
-*(Note: Update the image paths above to match the filenames in your repository.)*
+page2_geography_investors.png
 
 ---
 
@@ -95,26 +93,6 @@ To separate raw headline valuation from true value creation above invested capit
   * `Average ROI`, `Median ROI`, & `Avg MOIC` (Multiple on Invested Capital)
   * `Avg Nr of Yrs to Become U` & `Median Nr of Yrs to Become U`
   * Geographic share calculations: `% of Companies`, `% of Companies by Continent`, `% of Companies by Country`, and `% of Companies by City`
-
----
-
-## Repository Contents
-
-```text
-├── Unicorn_Companies_Analysis.pbix   # Interactive Power BI report file
-├── images/
-│   ├── page1_overview_industry.png   # Screenshot of Page 1
-│   └── page2_geography_investors.png # Screenshot of Page 2
-└── README.md                         # Project documentation
-```
-
----
-
-## How to Use
-
-1. Clone or download this repository.
-2. Open `Unicorn_Companies_Analysis.pbix` in **Power BI Desktop** (free).
-3. Use the top-right navigation buttons to switch between pages and the left-hand **Industry** slicer on Page 2 to explore sector-specific hubs and investors.
 
 ---
 
