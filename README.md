@@ -10,11 +10,11 @@ Rather than looking at headline valuations alone, this analysis evaluates **net 
 
 ### 1. Overview & Industry Breakdown
 
-page1_overview_industry.png
+[page1_overview_industry.png](https://github.com/helga-data/unicorn-companies/blob/main/page1_overview_industry.png)
 
 ### 2. Geographic Distribution & Top Investors
 
-page2_geography_investors.png
+[page2_geography_investors.png](https://github.com/helga-data/unicorn-companies/blob/main/page2_geography_investors.png)
 
 ---
 
