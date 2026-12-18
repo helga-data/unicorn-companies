@@ -98,4 +98,4 @@ To separate raw headline valuation from true value creation above invested capit
 
 ## Data Source
 
-* **Dataset:** Unicorn Companies (as of March 2022) — provided by [Maven Analytics](https://www.mavenanalytics.io/) (originally compiled from Wikipedia / CB Insights).
+* **Dataset:** Unicorn Companies (as of March 2022) — provided by [Maven Analytics](https://www.mavenanalytics.io/).
